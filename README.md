@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Rehan 👋
 
-<!--
-**rehannakwa/rehannakwa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst based in Bengaluru. I turn raw data into dashboards and insights that help teams make decisions.
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- **BI & Reporting:** Power BI, Excel
+- **Databases:** MySQL
+- **Data & AI:** Python, Databricks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Projects
+- [Databricks Customer Churn & Retention AI](https://github.com/rehannakwa/Databricks-Customer-Churn-Retention-Ai) – end-to-end churn prediction with retention recommendations
+- [MySQL Finance & Supply Chain Analytics](https://github.com/rehannakwa/MySQL-Finance-and-Supply-Chain-Analytics) – SQL analysis of finance and supply chain data
+- [Hospitality Domain Project](https://github.com/rehannakwa/Hospitality-Domain-Project-using-Power-BI) – Power BI dashboard
+- [Insurance Insights Dashboard](https://github.com/rehannakwa/Insurance-Insights-Dashboard-) – insurance analytics dashboard
+- [Power BI 360](https://github.com/rehannakwa/Power-Bi-360) – Power BI project
+- [Excel Sales Analytics](https://github.com/rehannakwa/Excel-Sales-Analytics) – sales analysis in Excel
+
+## 📫 Contact
+- LinkedIn: [rehan-nakwa](https://www.linkedin.com/in/rehan-nakwa)
+- Email: rehannakwa@gmail.com
